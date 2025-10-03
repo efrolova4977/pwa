@@ -1,0 +1,51 @@
+body{
+    font-family: "Apple Color Emoji";
+    cursor: url('/web/favicon.ico'), auto;
+}
+body {
+    cursor: url('/image/favicon.ico'), auto;
+}
+.main_arrow{
+    position: absolute;
+    top:50%;
+    transform: translateY(-50%);
+    width: 100px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.left_arrow {
+    left: 100px;
+}
+
+.right_arrow {
+    right: 120px;
+    transition: transform 0.2s ease;
+}
+.arrow {
+    width: 100px;
+    height: auto;
+    transition: transform 0.2s ease;
+}
+.left_arrow .arrow {
+    transform: rotate(180deg);
+}
+
+.right_arrow .arrow {
+    transform: rotate(0deg);
+}
+.personal_text{
+    text-transform: uppercase;
+}
+#menu_screen_content_inner {
+    text-align: center;
+    position: absolute;
+    top: 100px;
+}
+#personal_screen_content_inner{
+    position: absolute;
+    top: 110px;
+    font-weight: bold;
+}
